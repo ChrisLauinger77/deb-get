@@ -1,5 +1,5 @@
 DEFVER=1
-ARCHS_SUPPORTED="amd64 arm64"
+ARCHS_SUPPORTED="amd64 arm64 armhf i386"
 CODENAMES_SUPPORTED="trixie forky sid noble plucky questing resolute stonking"
 get_github_releases "nextpad-plus-plus/nextpad-plus-plus-linux" "latest"
 if [ "${ACTION}" != "prettylist" ]; then
